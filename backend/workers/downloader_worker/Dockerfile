@@ -1,7 +1,7 @@
 FROM mwader/static-ffmpeg:latest AS ffmpeg-source
 FROM denoland/deno:bin AS deno-source
 
-FROM python:3.11-slim
+FROM python:3.15-slim
 
 # Copy static ffmpeg, ffprobe, and deno binaries
 COPY --from=ffmpeg-source /ffmpeg /usr/local/bin/
