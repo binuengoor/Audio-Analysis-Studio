@@ -1,4 +1,4 @@
-FROM python:3.10-slim
+FROM python:3.15-slim
 
 # System dependencies for audio analysis, metadata, and spectrogram generation
 RUN apt-get update && apt-get install -y --no-install-recommends \
